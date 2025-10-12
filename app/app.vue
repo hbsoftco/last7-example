@@ -5,7 +5,4 @@
   </div>
 </template>
 
-<script setup lang="ts">
-console.log('App component loaded');
-
-</script>
+<script setup lang="ts"></script>
